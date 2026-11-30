@@ -140,43 +140,43 @@ namespace YMH219_SpeechApp
             btnModelSec.Location = new System.Drawing.Point(12, 268);
             btnModelSec.Name = "btnModelSec";
             btnModelSec.Text = "Model Seç";
-            btnModelSec.Size = new System.Drawing.Size(110, 32);
+            btnModelSec.Size = new System.Drawing.Size(100, 32);
             btnModelSec.TabIndex = 11;
             btnModelSec.UseVisualStyleBackColor = true;
             btnModelSec.Click += btnModelSec_Click;
             // btnDinle
             btnDinle.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left));
-            btnDinle.Location = new System.Drawing.Point(130, 268);
+            btnDinle.Location = new System.Drawing.Point(118, 268);
             btnDinle.Name = "btnDinle";
             btnDinle.Text = "Dinlemeyi Başlat";
-            btnDinle.Size = new System.Drawing.Size(110, 32);
+            btnDinle.Size = new System.Drawing.Size(145, 32);
             btnDinle.TabIndex = 12;
             btnDinle.UseVisualStyleBackColor = true;
             btnDinle.Click += btnDinle_Click;
             // btnDinlemeDurdur
             btnDinlemeDurdur.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left));
-            btnDinlemeDurdur.Location = new System.Drawing.Point(248, 268);
+            btnDinlemeDurdur.Location = new System.Drawing.Point(269, 268);
             btnDinlemeDurdur.Name = "btnDinlemeDurdur";
             btnDinlemeDurdur.Text = "Dinlemeyi Durdur";
-            btnDinlemeDurdur.Size = new System.Drawing.Size(110, 32);
+            btnDinlemeDurdur.Size = new System.Drawing.Size(145, 32);
             btnDinlemeDurdur.TabIndex = 13;
             btnDinlemeDurdur.UseVisualStyleBackColor = true;
             btnDinlemeDurdur.Click += btnDinlemeDurdur_Click;
             // btnTanimaTemizle
             btnTanimaTemizle.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left));
-            btnTanimaTemizle.Location = new System.Drawing.Point(366, 268);
+            btnTanimaTemizle.Location = new System.Drawing.Point(420, 268);
             btnTanimaTemizle.Name = "btnTanimaTemizle";
             btnTanimaTemizle.Text = "Temizle";
-            btnTanimaTemizle.Size = new System.Drawing.Size(90, 32);
+            btnTanimaTemizle.Size = new System.Drawing.Size(85, 32);
             btnTanimaTemizle.TabIndex = 14;
             btnTanimaTemizle.UseVisualStyleBackColor = true;
             btnTanimaTemizle.Click += btnTanimaTemizle_Click;
             // btnKaydet
             btnKaydet.Anchor = ((System.Windows.Forms.AnchorStyles)(System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left));
-            btnKaydet.Location = new System.Drawing.Point(464, 268);
+            btnKaydet.Location = new System.Drawing.Point(511, 268);
             btnKaydet.Name = "btnKaydet";
             btnKaydet.Text = "Kaydet (.txt)";
-            btnKaydet.Size = new System.Drawing.Size(110, 32);
+            btnKaydet.Size = new System.Drawing.Size(117, 32);
             btnKaydet.TabIndex = 15;
             btnKaydet.UseVisualStyleBackColor = true;
             btnKaydet.Click += btnKaydet_Click;
